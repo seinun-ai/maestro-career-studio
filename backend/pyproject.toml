@@ -28,7 +28,7 @@ dependencies = [
     "openai>=1.54",
     "anthropic>=1.13,<2",
     "jinja2>=3.1",
-    "typst==0.15.0",
+    "typst==0.15.2",
     "pyyaml>=6.0",
     "fastembed>=0.4",
     # PDF: pdfplumber (MIT) reads text, pypdfium2 (BSD-3-Clause/Apache-2.0)
